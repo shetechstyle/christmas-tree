@@ -34,18 +34,6 @@ Tap **Camera** and allow camera access.
 
 Hand tracking runs **entirely in your browser**. No video ever leaves your device.
 
-## 📱 Reel mode
-
-Tap **Reel** to get a clean, vertical layout for screen recording:
-
-- Camera with hand skeleton on top, the tree below
-- A *"pov: you coded a Christmas Tree"* title
-- Live labels for every gesture, like **✊ Fist** and **⭐ The star lights up**
-- The menu is hidden
-
-Tap the camera area to hide or show the title. **Double-tap** the screen to leave Reel mode.
-
-**To record:** open the site on your phone, tap **Reel**, start **Screen Recording** from Control Center, and play with the gestures.
 
 ## 🖱️ Without a camera
 
@@ -83,10 +71,5 @@ Download `index.html` and open it in a browser. For the camera to work, the page
 >
 > 🔊 No sound on iPhone or iPad? Tap the screen once, turn off Silent mode in Control Center, and check that no Bluetooth headphones are connected.
 
-## 💡 Inspiration
-
-Inspired by [christmas-tree-in-text](https://github.com/thedesignely/christmas-tree-in-text). This version is written from scratch, with its own gestures, ornaments, wishes and Reel mode.
-
----
 
 Made with 💗 by [@shetechstyle](https://github.com/shetechstyle)
